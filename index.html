@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Archon — The Light and the Dark</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header id="topbar">
+        <h1>ARCHON</h1>
+        <div id="turn-banner"></div>
+        <div id="cycle-indicator" title="Luminosity cycle">
+          <div id="cycle-track"><div id="cycle-marker"></div></div>
+        </div>
+        <button id="new-game-btn">New game</button>
+      </header>
+      <main>
+        <canvas id="board"></canvas>
+        <aside id="sidebar">
+          <section id="status"></section>
+          <section id="log"></section>
+        </aside>
+      </main>
+      <div id="overlay" class="hidden">
+        <div id="dialog"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
