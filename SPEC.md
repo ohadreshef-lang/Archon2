@@ -51,7 +51,7 @@ Note: the front row holds 7 Knights/Goblins on rows 2–8; the Djinni and Phoeni
 
 ### 2.2 Pieces
 
-18 pieces per side. Rosters are mirrored: each Light piece has a Dark counterpart with the same role but a distinct look and attack flavor. Stats below approximate the original and are the **baseline tuning table** (HP = lifespan; damage per hit; reload = seconds between attacks; speed = arena movement, relative 1–5).
+18 pieces per side. Rosters are mirrored: each Light piece has a Dark counterpart with the same role but a distinct look and attack flavor. Stats below approximate the original and are the **baseline tuning table** (HP = lifespan; damage per hit; reload = seconds between attacks; speed = arena movement, relative 1–5; proj = projectile travel speed, relative 1–5, "—" for melee/aura attacks).
 
 #### Movement types
 
@@ -61,38 +61,38 @@ Note: the front row holds 7 Knights/Goblins on rows 2–8; the Djinni and Phoeni
 
 #### Light roster
 
-| Piece | Count | Move | Arena attack | HP | Dmg | Reload | Speed |
-|---|---|---|---|---|---|---|---|
-| Knight | 7 | Ground 3 | Sword (melee lunge) | 5 | 5 | fast | 4 |
-| Archer | 2 | Ground 3 | Arrow (straight projectile) | 5 | 5 | medium | 3 |
-| Valkyrie | 2 | Fly 3 | Magic spear (projectile) | 8 | 7 | medium | 3 |
-| Golem | 2 | Ground 3 | Boulder (slow, heavy projectile) | 15 | 10 | very slow | 2 |
-| Unicorn | 2 | Ground 4 | Energy bolt (fast projectile) | 9 | 7 | medium | 4 |
-| Djinni | 1 | Fly 4 | Whirlwind (large projectile) | 15 | 6 | medium | 4 |
-| Phoenix | 1 | Fly 5 | Fire burst (AoE around self; invulnerable during burst) | 12 | 8 | slow | 4 |
-| Wizard | 1 | Teleport 3 | Fireball (fast projectile) — **spellcaster** | 10 | 10 | slow | 3 |
+| Piece | Count | Move | Arena attack | HP | Dmg | Reload | Speed | Proj |
+|---|---|---|---|---|---|---|---|---|
+| Knight | 7 | Ground 3 | Sword (melee lunge) | 5 | 5 | fast | 4 | — |
+| Archer | 2 | Ground 3 | Arrow (straight projectile) | 5 | 5 | medium | 3 | 4 |
+| Valkyrie | 2 | Fly 3 | Magic spear (projectile) | 8 | 7 | medium | 3 | 3 |
+| Golem | 2 | Ground 3 | Boulder (slow, heavy projectile) | 15 | 10 | very slow | 2 | 2 |
+| Unicorn | 2 | Ground 4 | Energy bolt (fast projectile) | 9 | 7 | medium | 4 | 5 |
+| Djinni | 1 | Fly 4 | Whirlwind (large projectile) | 15 | 6 | medium | 4 | 3 |
+| Phoenix | 1 | Fly 5 | Fire burst (AoE around self; invulnerable during burst) | 12 | 8 | slow | 4 | — |
+| Wizard | 1 | Teleport 3 | Fireball (fast projectile) — **spellcaster** | 10 | 10 | slow | 3 | 4 |
 
 #### Dark roster
 
-| Piece | Count | Move | Arena attack | HP | Dmg | Reload | Speed |
-|---|---|---|---|---|---|---|---|
-| Goblin | 7 | Ground 3 | Club (melee lunge) | 5 | 5 | fast | 4 |
-| Manticore | 2 | Ground 3 | Tail spikes (3-shot spread) | 8 | 4 | medium | 3 |
-| Banshee | 2 | Fly 3 | Scream (damage aura around self, drains while overlapping) | 8 | 1/tick | continuous | 3 |
-| Troll | 2 | Ground 3 | Boulder (slow, heavy projectile) | 14 | 10 | very slow | 2 |
-| Basilisk | 2 | Ground 3 | Eye beam (very fast projectile) | 6 | 9 | medium | 4 |
-| Shapeshifter | 1 | Fly 5 | **Copies the opposing piece's form and stats** at combat start (always an even match on paper) | — | — | — | — |
-| Dragon | 1 | Fly 4 | Fire breath (large, fast projectile) | 17 | 11 | slow | 3 |
-| Sorceress | 1 | Teleport 3 | Lightning bolt (fast projectile) — **spellcaster** | 10 | 10 | slow | 3 |
+| Piece | Count | Move | Arena attack | HP | Dmg | Reload | Speed | Proj |
+|---|---|---|---|---|---|---|---|---|
+| Goblin | 7 | Ground 3 | Club (melee lunge) | 5 | 5 | fast | 4 | — |
+| Manticore | 2 | Ground 3 | Tail spikes (3-shot spread) | 8 | 4 | medium | 3 | 3 |
+| Banshee | 2 | Fly 3 | Scream (damage aura around self, drains while overlapping) | 8 | 1/tick | continuous | 3 | — |
+| Troll | 2 | Ground 3 | Boulder (slow, heavy projectile) | 14 | 10 | very slow | 2 | 2 |
+| Basilisk | 2 | Ground 3 | Eye beam (very fast projectile) | 6 | 9 | medium | 4 | 5 |
+| Shapeshifter | 1 | Fly 5 | **Copies the opposing piece's form and stats** at combat start (always an even match on paper) | — | — | — | — | — |
+| Dragon | 1 | Fly 4 | Fire breath (large, fast projectile) | 17 | 11 | slow | 3 | 4 |
+| Sorceress | 1 | Teleport 3 | Lightning bolt (fast projectile) — **spellcaster** | 10 | 10 | slow | 3 | 4 |
 
 #### Elementals (spell-summoned only, fight one battle then vanish)
 
-| Elemental | Attack | HP | Dmg | Speed |
-|---|---|---|---|---|
-| Air | Tornado projectile | 12 | 5 | 5 |
-| Earth | Boulder | 17 | 9 | 2 |
-| Fire | Fireball | 10 | 7 | 4 |
-| Water | Ice ball | 14 | 6 | 3 |
+| Elemental | Attack | HP | Dmg | Speed | Proj |
+|---|---|---|---|---|---|
+| Air | Tornado projectile | 12 | 5 | 5 | 4 |
+| Earth | Boulder | 17 | 9 | 2 | 2 |
+| Fire | Fireball | 10 | 7 | 4 | 4 |
+| Water | Ice ball | 14 | 6 | 3 | 3 |
 
 Elementals are unaffected by square luminance.
 
