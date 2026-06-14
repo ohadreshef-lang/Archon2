@@ -36,6 +36,30 @@ npm run build    # type-check + production build
 npx tsx scripts/render-check.ts   # headless render + AI self-play smoke test
 ```
 
+## Deploy (GitHub Pages)
+
+The board game is a fully static site, deployed via GitHub Actions
+([`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)).
+
+**One-time setup:** in the repo, go to **Settings → Pages → Build and
+deployment → Source** and select **GitHub Actions**.
+
+After that:
+
+- Pushes to `main` build, test, and publish automatically to
+  `https://ohadreshef-lang.github.io/Archon2/`.
+- To deploy a feature branch before merging, run the **Deploy to GitHub
+  Pages** workflow manually from the **Actions** tab (it accepts any branch).
+
+The site's sub-path (`/Archon2/`) is set via Vite's `base` in
+[`vite.config.ts`](vite.config.ts); override it with the `BASE_PATH` env var
+if you rename the repo or host elsewhere (e.g. `BASE_PATH=/ npm run build`
+for a root-domain host like Vercel).
+
+> Note: online multiplayer (a later milestone) needs a persistent WebSocket
+> server, which GitHub Pages cannot host — the static client will stay here
+> and the server will run on a separate host (Render/Fly/Railway).
+
 ## Play
 
 - Click one of your pieces → legal destinations show as green dots.
