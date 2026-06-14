@@ -51,10 +51,11 @@ After that:
 - To deploy a feature branch before merging, run the **Deploy to GitHub
   Pages** workflow manually from the **Actions** tab (it accepts any branch).
 
-The site's sub-path (`/Archon2/`) is set via Vite's `base` in
-[`vite.config.ts`](vite.config.ts); override it with the `BASE_PATH` env var
-if you rename the repo or host elsewhere (e.g. `BASE_PATH=/ npm run build`
-for a root-domain host like Vercel).
+The production build uses **relative** asset paths (`base: './'` in
+[`vite.config.ts`](vite.config.ts)), so it works from any sub-path — a GitHub
+Pages project site (`/Archon2/`), any capitalization of the repo name, or a
+root-domain host like Vercel/Netlify — with no per-host config. Override with
+the `BASE_PATH` env var only if you need an absolute base.
 
 > Note: online multiplayer (a later milestone) needs a persistent WebSocket
 > server, which GitHub Pages cannot host — the static client will stay here
